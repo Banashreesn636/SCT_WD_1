@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  line-height: 1.6;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: transparent;
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+  padding: 15px 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 10px 15px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-links li a:hover {
+  background: white;
+  color: black;
+  border-radius: 5px;
+}
+
+.scrolled {
+  background-color: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+main {
+  margin-top: 80px;
+}
+
+.section {
+  min-height: 100vh;
+  padding: 100px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #ffdd57;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+p, li {
+  font-size: 1.2rem;
+}
+
+/* 🎨 Section Colors */
+.home {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.about {
+  background: linear-gradient(to right, #43e97b, #38f9d7);
+}
+
+.services {
+  background: linear-gradient(to right, #fa709a, #fee140);
+  color: #222;
+}
+
+.services h2 {
+  color: #111;
+}
+
+.services ul {
+  list-style: none;
+  margin-top: 20px;
+  font-size: 1.3rem;
+}
+
+.services li {
+  margin: 10px 0;
+}
+
+.contact {
+  background: linear-gradient(to right, #8360c3, #2ebf91);
+}
